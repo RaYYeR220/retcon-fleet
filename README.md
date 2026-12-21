@@ -6,7 +6,7 @@ Argo CD syncs `apps/boutique` from `main` into the `boutique` namespace. Nobody 
 
 | Check | What it enforces |
 |---|---|
-| `SonarCloud Code Analysis` | SonarQube Cloud's quality gate on the Kubernetes manifests (privileged containers, host paths, missing limits, unpinned images, secrets in env, and the rest of the Kubernetes rule set) |
+| `sonar` | SonarQube Cloud analyses the pull request and the job fails unless the quality gate passes on the Kubernetes manifests (privileged containers, host paths, missing limits, unpinned images, secrets in env, and the rest of the Kubernetes rule set) |
 | `validate` | The kustomization renders, and every object passes `kubeconform` against Kubernetes 1.35 |
 
 When live state drifts from this repository, Retcon decides which side is right. Changes it keeps arrive here as pull requests and merge only when both checks pass. Changes it rejects are put back to match `main`.
