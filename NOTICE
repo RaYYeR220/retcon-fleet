@@ -1,0 +1,4 @@
+retcon-fleet
+The manifests under apps/boutique are derived from Online Boutique
+(https://github.com/GoogleCloudPlatform/microservices-demo, v0.10.7),
+Copyright Google LLC, licensed under the Apache License, Version 2.0.
