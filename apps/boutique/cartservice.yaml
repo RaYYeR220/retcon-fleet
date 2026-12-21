@@ -39,10 +39,10 @@ spec:
         resources:
           requests:
             cpu: 200m
-            memory: 64Mi
+            memory: 32Mi
           limits:
             cpu: 300m
-            memory: 128Mi
+            memory: 48Mi
         readinessProbe:
           initialDelaySeconds: 15
           grpc:
